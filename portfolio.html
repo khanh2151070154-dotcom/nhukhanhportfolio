@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio - Nhu Khanh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">NHU KHANH (KEIZII)</div>
+ <nav class="menu">
+  <a href="about.html">About</a>
+  <a class="active" href="portfolio.html">Portfolio</a>
+</nav>
+
+</header>
+
+<section class="banner">
+  <h1>PORTFOLIO</h1>
+</section>
+
+<!-- FILTER -->
+<div class="filter">
+  <button class="active" data-filter="all">All</button>
+  <button data-filter="board">Board game</button>
+  <button data-filter="personal">Personal</button>
+  <button data-filter="props">Props</button>
+</div>
+
+<!-- PROJECT GRID -->
+  <section class="projects">
+<!-- BOARD GAME 1 -->
+<div class="project board" data-project="board1">
+  <img src="images/board1/1.jpg">
+  <img src="images/board1/2.jpg">
+  <div class="overlay">
+    <h3>Board Game Project 1</h3>
+  </div>
+</div>
+
+<!-- BOARD GAME 2 -->
+<div class="project board" data-project="board2">
+  <img src="images/board1/2.jpg">
+  <div class="overlay">
+    <h3>Board Game Project 2</h3>
+  </div>
+</div>
+
+<!-- BOARD GAME 3 -->
+<div class="project board" data-project="board3">
+  <img src="images/board/board3/1.jpg">
+  <div class="overlay">
+    <h3>Board Game Project 3</h3>
+  </div>
+</div>
+
+<!-- BOARD GAME 4 -->
+<div class="project board" data-project="board4">
+  <img src="images/board/board4/1.jpg">
+  <div class="overlay">
+    <h3>Board Game Project 4</h3>
+  </div>
+</div>
+
+</section>
+
+<div class="modal" id="modal">
+  <span class="close">&times;</span>
+  <div class="modal-images"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
